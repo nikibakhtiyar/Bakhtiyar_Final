@@ -1,0 +1,57 @@
+body {
+    background-color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    padding: 20px;
+}
+
+/* Title */
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+    text-align: center; /* center NIQI */
+}
+
+/* Subtitle under NIQI */
+p:first-of-type {
+    text-align: center;
+}
+
+/* Centered image */
+.center-image-container {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.center-image {
+    width: 300px;      /* medium size */
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* Center About title */
+.center {
+    text-align: center;
+}
+
+/* Center About text */
+.about-center-text {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h2 {
+    margin-top: 40px;
+    color: #ffe6ff;
+}
+
+a {
+    color: rgb(222, 39, 136);
+}
+
+hr {
+    margin: 30px 0;
+    border: 0.5px solid rgba(255, 255, 255, 0.4);
+}
